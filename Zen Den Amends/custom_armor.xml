@@ -58,7 +58,7 @@
           <usegear>Biomonitor</usegear>
           <usegear rating="4">Medkit</usegear>
         </gears>
-        <source>ZDR</source>
+        <source>6e</source>
         <page>1</page>
       </armor>
       <armor>
@@ -101,7 +101,7 @@
         <gears>
           <usegear>Savior Medkit</usegear>
         </gears>
-        <source>ZDR</source>
+        <source>6e</source>
         <page>1</page>
         <notes>Must be worn with GAPS (Light) and GAPS (Medium).</notes>
       </armor>
@@ -118,7 +118,7 @@
           <usegear>Flare Compensation</usegear>
           <usegear>Smartlink</usegear>
         </gears>
-        <source>ZDR</source>
+        <source>6e</source>
         <page>1</page>
       </armor>
       <armor>
@@ -137,7 +137,7 @@
           <usegear rating="1">Vision Enhancement</usegear>
           <usegear rating="1">Audio Enhancement</usegear>
         </gears>
-        <source>ZDR</source>
+        <source>6e</source>
         <page>1</page>
       </armor>
       <armor>
@@ -161,7 +161,7 @@
         <gears>
           <usegear>Gas Mask</usegear>
         </gears>
-        <source>ZDR</source>
+        <source>6e</source>
         <page>1</page>
         <notes>12 hour oxygen supply, 24 hour power supply.</notes>
       </armor>
@@ -183,7 +183,7 @@
           <name rating="6">Radiation Shielding</name>
           <name>Restrictive</name>
         </mods>
-        <source>ZDR</source>
+        <source>6e</source>
         <page>1</page>
         <notes>12 hour oxygen supply, 24 hour power supply.</notes>
       </armor>
@@ -204,7 +204,7 @@
           <name rating="6">Fire Resistance</name>
           <name rating="6">Radiation Shielding</name>
         </mods>
-        <source>ZDR</source>
+        <source>6e</source>
         <page>1</page>
         <notes>12 hour oxygen supply, 24 hour power supply.</notes>
       </armor>
@@ -220,8 +220,8 @@
           <usegear>Gas Mask</usegear>
           <usegear>Flare Compensation</usegear>
         </gears>
-        <source>RG</source>
-        <page>66</page>
+        <source>6e</source>
+        <page>1</page>
       </armor>
       <armor>
         <id>1243d5d9-db05-40db-9a85-d109f0527226</id>
@@ -247,7 +247,7 @@
             <val>1</val>
           </specificattribute>
         </bonus>
-        <source>ZDR</source>
+        <source>6e</source>
         <page>1</page>
         <notes>Pilot Rating 2. Attribute bonuses only apply if properly fit for wearer.</notes>
       </armor>
@@ -275,7 +275,7 @@
             <val>1</val>
           </specificattribute>
         </bonus>
-        <source>ZDR</source>
+        <source>6e</source>
         <page>1</page>
         <notes>Pilot Rating 2. Attribute bonuses only apply if properly fit for wearer.</notes>
       </armor>
@@ -300,7 +300,7 @@
             <val>2</val>
           </specificattribute>
         </bonus>
-        <source>ZDR</source>
+        <source>6e</source>
         <page>1</page>
         <notes>Pilot Rating 2. Attribute bonuses only apply if properly fit for wearer.</notes>
       </armor>
@@ -325,7 +325,7 @@
             <val>2</val>
           </specificattribute>
         </bonus>
-        <source>ZDR</source>
+        <source>6e</source>
         <page>1</page>
         <notes>Pilot Rating 2. Attribute bonuses only apply if properly fit for wearer.</notes>
       </armor>
@@ -384,7 +384,7 @@
         <mods>
           <name>Custom Fit</name>
         </mods>
-        <source>ZDR</source>
+        <source>6e</source>
         <page>1</page>
       </armor>
       <armor>
@@ -398,7 +398,7 @@
         <mods>
           <name>Electrochromic Clothing</name>
         </mods>
-        <source>ZDR</source>
+        <source>6e</source>
         <page>1</page>
       </armor>
       <armor>
@@ -410,7 +410,7 @@
         <armorcapacity>0</armorcapacity>
         <avail>6</avail>
         <cost>Rating * 5000</cost>
-        <source>ZDR</source>
+        <source>6e</source>
         <page>1</page>
       </armor>
     </armors>
@@ -424,7 +424,7 @@
       <armorcapacity>[1]</armorcapacity>
       <avail>0</avail>
       <cost>Armor Cost * 0.05</cost>
-      <source>ZDR</source>
+      <source>6e</source>
       <page>1</page>
       <notes>Availability is equal to the armor being upgraded. Cannot be used along with a helmet or ballistic mask.</notes>
     </mod>
@@ -436,7 +436,7 @@
       <armorcapacity>[2]</armorcapacity>
       <avail>0</avail>
       <cost>8500</cost>
-      <source>ZDR</source>
+      <source>6e</source>
       <page>1</page>
       <notes>Allows removing armor with 1 Complex action. Wireless: armor can be removed as a Simple action.</notes>
     </mod>
@@ -449,7 +449,7 @@
       <armorcapacity>[0]</armorcapacity>
       <avail>0</avail>
       <cost>0</cost>
-      <source>ZDR</source>
+      <source>6e</source>
       <page>1</page>
       <notes>Equip on transforming armor to represent the armor reduction.</notes>
     </mod>
@@ -462,7 +462,7 @@
       <armorcapacity>[0]</armorcapacity>
       <avail>0</avail>
       <cost>0</cost>
-      <source>ZDR</source>
+      <source>6e</source>
       <page>1</page>
       <notes>Equip on transforming non-armor clothing.</notes>
     </mod>
@@ -476,7 +476,7 @@
       <armorcapacity>[0]</armorcapacity>
       <avail>0</avail>
       <cost>0</cost>
-      <source>ZDR</source>
+      <source>6e</source>
       <page>1</page>
       <notes>Reduces background count value by 2 or caps it at +/-10. Blocks external attunement and astral projection.</notes>
     </mod>
