@@ -959,7 +959,7 @@
 			<addoncategory>Drug Grades</addoncategory>
 			<addoncategory>Custom</addoncategory>
 			<rating>0</rating>
-			<source>ZDR</source>
+			<source>6e</source>
 			<page>1</page>
 			<avail>12F</avail>
 			<cost>3000</cost>
@@ -972,21 +972,7 @@
 			<addoncategory>Drug Grades</addoncategory>
 			<addoncategory>Custom</addoncategory>
 			<rating>0</rating>
-			<source>ZDR</source>
-			<page>1</page>
-			<avail>16F</avail>
-			<cost>900</cost>
-			<ammoforweapontype noextra="True">spraypen</ammoforweapontype>
-			<notes>Addiction Rating 11, Threshold 3 (Both), Injection + Inhalation Vector. -3 STR, +4 REA, +3 INT, +1 WIL for duration.</notes>
-		</gear>
-		<gear>
-			<id>62c438ba-f738-4f63-87f5-7f45011a1eb2</id>
-			<name>Eel</name>
-			<category>Drugs</category>
-			<addoncategory>Drug Grades</addoncategory>
-			<addoncategory>Custom</addoncategory>
-			<rating>0</rating>
-			<source>ZDR</source>
+			<source>6e</source>
 			<page>1</page>
 			<avail>16F</avail>
 			<cost>900</cost>
@@ -1000,7 +986,7 @@
 			<addoncategory>Drug Grades</addoncategory>
 			<addoncategory>Custom</addoncategory>
 			<rating>0</rating>
-			<source>ZDR</source>
+			<source>6e</source>
 			<page>1</page>
 			<avail>12F</avail>
 			<cost>750</cost>
@@ -1013,7 +999,7 @@
 			<addoncategory>Drug Grades</addoncategory>
 			<addoncategory>Custom</addoncategory>
 			<rating>0</rating>
-			<source>ZDR</source>
+			<source>6e</source>
 			<page>1</page>
 			<avail>12</avail>
 			<cost>280</cost>
@@ -1024,7 +1010,7 @@
 			<name>Spell Stripper</name>
 			<category>Toxins</category>
 			<rating>0</rating>
-			<source>ZDR</source>
+			<source>6e</source>
 			<page>1</page>
 			<avail>12F</avail>
 			<cost>750</cost>
@@ -1036,7 +1022,7 @@
 			<name>Voidburst</name>
 			<category>Toxins</category>
 			<rating>0</rating>
-			<source>ZDR</source>
+			<source>6e</source>
 			<page>1</page>
 			<avail>12F</avail>
 			<cost>1050</cost>
@@ -1048,7 +1034,7 @@
 			<name>God Chip BTL</name>
 			<category>BTLs</category>
 			<rating>0</rating>
-			<source>ZDR</source>
+			<source>6e</source>
 			<page>1</page>
 			<avail>15F</avail>
 			<cost>1250</cost>
@@ -1059,7 +1045,7 @@
 			<name>Vulcan BTL</name>
 			<category>BTLs</category>
 			<rating>0</rating>
-			<source>ZDR</source>
+			<source>6e</source>
 			<page>1</page>
 			<avail>8R</avail>
 			<cost>300</cost>
