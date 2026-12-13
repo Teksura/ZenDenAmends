@@ -22,7 +22,7 @@
       <points>1</points>
       <levels>True</levels>
       <limit>12</limit>
-      <source>ZDR</source>
+      <source>6e</source>
       <page>1</page>
       <adeptway>0.5</adeptway>
       <adeptwayrequires>
@@ -87,7 +87,7 @@
       <levels>True</levels>
       <maxlevels>2</maxlevels>
       <limit>2</limit>
-      <source>ZDR</source>
+      <source>6e</source>
       <page>1</page>
       <adeptway>0.5</adeptway>
       <adeptwayrequires>
@@ -111,7 +111,7 @@
       <points>2</points>
       <levels>False</levels>
       <limit>1</limit>
-      <source>ZDR</source>
+      <source>6e</source>
       <page>1</page>
       <action>Complex</action>
       <adeptway>1</adeptway>
@@ -132,7 +132,7 @@
       <points>1</points>
       <levels>False</levels>
       <limit>1</limit>
-      <source>ZDR</source>
+      <source>6e</source>
       <page>1</page>
       <adeptway>0.5</adeptway>
       <adeptwayrequires>
@@ -153,7 +153,7 @@
       <points>0.5</points>
       <levels>False</levels>
       <limit>1</limit>
-      <source>ZDR</source>
+      <source>6e</source>
       <page>1</page>
       <adeptway>0.25</adeptway>
       <adeptwayrequires>
@@ -174,7 +174,7 @@
       <points>1</points>
       <levels>False</levels>
       <limit>1</limit>
-      <source>ZDR</source>
+      <source>6e</source>
       <page>1</page>
       <adeptway>0.5</adeptway>
       <adeptwayrequires>
@@ -231,7 +231,7 @@
       <id>a396d1f5-0770-4b57-a3b9-a5cbfb63a315</id>
       <name>Stride</name>
       <power>Dash</power>
-      <source>ZDR</source>
+      <source>6e</source>
       <page>1</page>
       <bonus>
         <walkmultiplier>

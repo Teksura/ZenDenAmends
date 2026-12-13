@@ -25,7 +25,7 @@
       <mount>Under</mount>
       <avail>9F</avail>
       <cost>1125</cost>
-      <source>ZDR</source>
+      <source>6e</source>
       <page>1</page>
       <rating>0</rating>
       <required>
@@ -64,7 +64,7 @@
       <mount />
       <avail>14</avail>
       <cost>Weapon Cost</cost>
-      <source>ZDR</source>
+      <source>6e</source>
       <page>1</page>
       <accuracy>1</accuracy>
       <ap>-2</ap>
@@ -90,7 +90,7 @@
       <mount />
       <avail>12F</avail>
       <cost>1000</cost>
-      <source>ZDR</source>
+      <source>6e</source>
       <page>1</page>
       <conceal>-2</conceal>
       <rating>0</rating>
@@ -113,7 +113,7 @@
       <mount />
       <avail>+3</avail>
       <cost>Weapon Cost</cost>
-      <source>ZDR</source>
+      <source>6e</source>
       <page>1</page>
       <wirelessweaponbonus>
         <ap>-1</ap>
@@ -140,7 +140,7 @@
       <mount />
       <avail>+3</avail>
       <cost>275</cost>
-      <source>ZDR</source>
+      <source>6e</source>
       <page>1</page>
       <ap>-1</ap>
       <rating>0</rating>
