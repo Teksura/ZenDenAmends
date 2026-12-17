@@ -524,6 +524,10 @@
 			<addweapon>Rolling Blades (Unarmed)</addweapon>
 		</weapon>
 		<weapon>
+			<name>Forearm Snap-Blades</name>
+			<addweapon>Forearm Snap-Blades (Unarmed)</addweapon>
+		</weapon>
+		<weapon>
 			<name>Nodachi</name>
 			<conceal amendoperation="replace">+10</conceal>
 		</weapon>
