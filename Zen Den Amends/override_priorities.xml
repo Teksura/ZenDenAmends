@@ -64,6 +64,11 @@
 							<value>8</value>
 							<karma>0</karma>
 						</metavariant>
+						<metavariant>
+							<name>Valkyrie</name>
+							<value>8</value>
+							<karma>15</karma>
+						</metavariant>
 					</metavariants>
 				</metatype>
 				<metatype>
@@ -211,6 +216,11 @@
 							<karma>5</karma>
 						</metavariant>
 						<metavariant>
+							<name>Valkyrie</name>
+							<value>8</value>
+							<karma>15</karma>
+						</metavariant>
+						<metavariant>
 							<name>Elf</name>
 							<value>8</value>
 							<karma>10</karma>
@@ -326,6 +336,11 @@
 							<name>Nartaki</name>
 							<value>8</value>
 							<karma>5</karma>
+						</metavariant>
+						<metavariant>
+							<name>Valkyrie</name>
+							<value>8</value>
+							<karma>15</karma>
 						</metavariant>
 						<metavariant>
 							<name>Elf</name>
@@ -445,6 +460,11 @@
 							<karma>10</karma>
 						</metavariant>
 						<metavariant>
+							<name>Valkyrie</name>
+							<value>7</value>
+							<karma>15</karma>
+						</metavariant>
+						<metavariant>
 							<name>Elf</name>
 							<value>7</value>
 							<karma>15</karma>
@@ -562,6 +582,11 @@
 							<karma>10</karma>
 						</metavariant>
 						<metavariant>
+							<name>Valkyrie</name>
+							<value>7</value>
+							<karma>15</karma>
+						</metavariant>
+						<metavariant>
 							<name>Elf</name>
 							<value>7</value>
 							<karma>15</karma>
@@ -675,6 +700,11 @@
 						</metavariant>
 						<metavariant>
 							<name>Nartaki</name>
+							<value>6</value>
+							<karma>15</karma>
+						</metavariant>
+						<metavariant>
+							<name>Valkyrie</name>
 							<value>6</value>
 							<karma>15</karma>
 						</metavariant>
@@ -796,6 +826,11 @@
 							<karma>15</karma>
 						</metavariant>
 						<metavariant>
+							<name>Valkyrie</name>
+							<value>6</value>
+							<karma>15</karma>
+						</metavariant>
+						<metavariant>
 							<name>Elf</name>
 							<value>6</value>
 							<karma>20</karma>
@@ -911,6 +946,11 @@
 							<name>Nartaki</name>
 							<value>4</value>
 							<karma>20</karma>
+						</metavariant>
+						<metavariant>
+							<name>Valkyrie</name>
+							<value>4</value>
+							<karma>15</karma>
 						</metavariant>
 						<metavariant>
 							<name>Elf</name>
@@ -1030,6 +1070,11 @@
 							<karma>20</karma>
 						</metavariant>
 						<metavariant>
+							<name>Valkyrie</name>
+							<value>6</value>
+							<karma>15</karma>
+						</metavariant>
+						<metavariant>
 							<name>Elf</name>
 							<value>6</value>
 							<karma>25</karma>
@@ -1145,6 +1190,11 @@
 							<name>Nartaki</name>
 							<value>4</value>
 							<karma>20</karma>
+						</metavariant>
+						<metavariant>
+							<name>Valkyrie</name>
+							<value>4</value>
+							<karma>15</karma>
 						</metavariant>
 						<metavariant>
 							<name>Elf</name>
@@ -1264,6 +1314,11 @@
 							<karma>25</karma>
 						</metavariant>
 						<metavariant>
+							<name>Valkyrie</name>
+							<value>4</value>
+							<karma>15</karma>
+						</metavariant>
+						<metavariant>
 							<name>Elf</name>
 							<value>4</value>
 							<karma>30</karma>
@@ -1379,6 +1434,11 @@
 							<name>Nartaki</name>
 							<value>4</value>
 							<karma>25</karma>
+						</metavariant>
+						<metavariant>
+							<name>Valkyrie</name>
+							<value>4</value>
+							<karma>15</karma>
 						</metavariant>
 						<metavariant>
 							<name>Elf</name>
@@ -1528,6 +1588,11 @@
 							<value>6</value>
 							<karma>0</karma>
 						</metavariant>
+						<metavariant>
+							<name>Valkyrie</name>
+							<value>6</value>
+							<karma>15</karma>
+						</metavariant>
 					</metavariants>
 				</metatype>
 				<metatype>
@@ -1675,6 +1740,11 @@
 							<karma>5</karma>
 						</metavariant>
 						<metavariant>
+							<name>Valkyrie</name>
+							<value>6</value>
+							<karma>15</karma>
+						</metavariant>
+						<metavariant>
 							<name>Elf</name>
 							<value>6</value>
 							<karma>10</karma>
@@ -1790,6 +1860,11 @@
 							<name>Nartaki</name>
 							<value>6</value>
 							<karma>5</karma>
+						</metavariant>
+						<metavariant>
+							<name>Valkyrie</name>
+							<value>6</value>
+							<karma>15</karma>
 						</metavariant>
 						<metavariant>
 							<name>Elf</name>
@@ -1909,6 +1984,11 @@
 							<karma>10</karma>
 						</metavariant>
 						<metavariant>
+							<name>Valkyrie</name>
+							<value>5</value>
+							<karma>15</karma>
+						</metavariant>
+						<metavariant>
 							<name>Elf</name>
 							<value>5</value>
 							<karma>15</karma>
@@ -2026,6 +2106,11 @@
 							<karma>10</karma>
 						</metavariant>
 						<metavariant>
+							<name>Valkyrie</name>
+							<value>5</value>
+							<karma>15</karma>
+						</metavariant>
+						<metavariant>
 							<name>Elf</name>
 							<value>5</value>
 							<karma>15</karma>
@@ -2139,6 +2224,11 @@
 						</metavariant>
 						<metavariant>
 							<name>Nartaki</name>
+							<value>4</value>
+							<karma>15</karma>
+						</metavariant>
+						<metavariant>
+							<name>Valkyrie</name>
 							<value>4</value>
 							<karma>15</karma>
 						</metavariant>
@@ -2260,6 +2350,11 @@
 							<karma>15</karma>
 						</metavariant>
 						<metavariant>
+							<name>Valkyrie</name>
+							<value>4</value>
+							<karma>15</karma>
+						</metavariant>
+						<metavariant>
 							<name>Elf</name>
 							<value>4</value>
 							<karma>20</karma>
@@ -2375,6 +2470,11 @@
 							<name>Nartaki</name>
 							<value>2</value>
 							<karma>20</karma>
+						</metavariant>
+						<metavariant>
+							<name>Valkyrie</name>
+							<value>2</value>
+							<karma>15</karma>
 						</metavariant>
 						<metavariant>
 							<name>Elf</name>
@@ -2494,6 +2594,11 @@
 							<karma>20</karma>
 						</metavariant>
 						<metavariant>
+							<name>Valkyrie</name>
+							<value>4</value>
+							<karma>15</karma>
+						</metavariant>
+						<metavariant>
 							<name>Elf</name>
 							<value>4</value>
 							<karma>25</karma>
@@ -2609,6 +2714,11 @@
 							<name>Nartaki</name>
 							<value>2</value>
 							<karma>20</karma>
+						</metavariant>
+						<metavariant>
+							<name>Valkyrie</name>
+							<value>2</value>
+							<karma>15</karma>
 						</metavariant>
 						<metavariant>
 							<name>Elf</name>
@@ -2728,6 +2838,11 @@
 							<karma>25</karma>
 						</metavariant>
 						<metavariant>
+							<name>Valkyrie</name>
+							<value>2</value>
+							<karma>15</karma>
+						</metavariant>
+						<metavariant>
 							<name>Elf</name>
 							<value>2</value>
 							<karma>30</karma>
@@ -2843,6 +2958,11 @@
 							<name>Nartaki</name>
 							<value>2</value>
 							<karma>25</karma>
+						</metavariant>
+						<metavariant>
+							<name>Valkyrie</name>
+							<value>2</value>
+							<karma>15</karma>
 						</metavariant>
 						<metavariant>
 							<name>Elf</name>
@@ -2992,6 +3112,11 @@
 							<value>4</value>
 							<karma>0</karma>
 						</metavariant>
+						<metavariant>
+							<name>Valkyrie</name>
+							<value>4</value>
+							<karma>15</karma>
+						</metavariant>
 					</metavariants>
 				</metatype>
 				<metatype>
@@ -3140,6 +3265,11 @@
 							<karma>5</karma>
 						</metavariant>
 						<metavariant>
+							<name>Valkyrie</name>
+							<value>4</value>
+							<karma>15</karma>
+						</metavariant>
+						<metavariant>
 							<name>Elf</name>
 							<value>4</value>
 							<karma>10</karma>
@@ -3255,6 +3385,11 @@
 							<name>Nartaki</name>
 							<value>4</value>
 							<karma>5</karma>
+						</metavariant>
+						<metavariant>
+							<name>Valkyrie</name>
+							<value>4</value>
+							<karma>15</karma>
 						</metavariant>
 						<metavariant>
 							<name>Elf</name>
@@ -3374,6 +3509,11 @@
 							<karma>10</karma>
 						</metavariant>
 						<metavariant>
+							<name>Valkyrie</name>
+							<value>3</value>
+							<karma>15</karma>
+						</metavariant>
+						<metavariant>
 							<name>Elf</name>
 							<value>3</value>
 							<karma>15</karma>
@@ -3491,6 +3631,11 @@
 							<karma>10</karma>
 						</metavariant>
 						<metavariant>
+							<name>Valkyrie</name>
+							<value>3</value>
+							<karma>15</karma>
+						</metavariant>
+						<metavariant>
 							<name>Elf</name>
 							<value>3</value>
 							<karma>15</karma>
@@ -3604,6 +3749,11 @@
 						</metavariant>
 						<metavariant>
 							<name>Nartaki</name>
+							<value>2</value>
+							<karma>15</karma>
+						</metavariant>
+						<metavariant>
+							<name>Valkyrie</name>
 							<value>2</value>
 							<karma>15</karma>
 						</metavariant>
@@ -3725,6 +3875,11 @@
 							<karma>15</karma>
 						</metavariant>
 						<metavariant>
+							<name>Valkyrie</name>
+							<value>2</value>
+							<karma>15</karma>
+						</metavariant>
+						<metavariant>
 							<name>Elf</name>
 							<value>2</value>
 							<karma>20</karma>
@@ -3840,6 +3995,11 @@
 							<name>Nartaki</name>
 							<value>0</value>
 							<karma>20</karma>
+						</metavariant>
+						<metavariant>
+							<name>Valkyrie</name>
+							<value>0</value>
+							<karma>15</karma>
 						</metavariant>
 						<metavariant>
 							<name>Elf</name>
@@ -3959,6 +4119,11 @@
 							<karma>20</karma>
 						</metavariant>
 						<metavariant>
+							<name>Valkyrie</name>
+							<value>2</value>
+							<karma>15</karma>
+						</metavariant>
+						<metavariant>
 							<name>Elf</name>
 							<value>2</value>
 							<karma>25</karma>
@@ -4074,6 +4239,11 @@
 							<name>Nartaki</name>
 							<value>0</value>
 							<karma>20</karma>
+						</metavariant>
+						<metavariant>
+							<name>Valkyrie</name>
+							<value>0</value>
+							<karma>15</karma>
 						</metavariant>
 						<metavariant>
 							<name>Elf</name>
@@ -4193,6 +4363,11 @@
 							<karma>25</karma>
 						</metavariant>
 						<metavariant>
+							<name>Valkyrie</name>
+							<value>0</value>
+							<karma>15</karma>
+						</metavariant>
+						<metavariant>
 							<name>Elf</name>
 							<value>0</value>
 							<karma>30</karma>
@@ -4308,6 +4483,11 @@
 							<name>Nartaki</name>
 							<value>0</value>
 							<karma>25</karma>
+						</metavariant>
+						<metavariant>
+							<name>Valkyrie</name>
+							<value>0</value>
+							<karma>15</karma>
 						</metavariant>
 						<metavariant>
 							<name>Elf</name>
@@ -4457,6 +4637,11 @@
 							<value>2</value>
 							<karma>0</karma>
 						</metavariant>
+						<metavariant>
+							<name>Valkyrie</name>
+							<value>2</value>
+							<karma>15</karma>
+						</metavariant>
 					</metavariants>
 				</metatype>
 				<metatype>
@@ -4557,6 +4742,11 @@
 							<name>Nartaki</name>
 							<value>1</value>
 							<karma>0</karma>
+						</metavariant>
+						<metavariant>
+							<name>Valkyrie</name>
+							<value>1</value>
+							<karma>15</karma>
 						</metavariant>
 					</metavariants>
 				</metatype>

@@ -25,6 +25,10 @@
       <hide />
     </echo>
     <echo>
+      <name>Skinlink</name>
+      <hide />
+    </echo>
+    <echo>
       <name>Mind Over Machine</name>
 	    <required>
         <Echo>MMRI</Echo>

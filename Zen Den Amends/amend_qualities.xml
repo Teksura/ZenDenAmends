@@ -3235,14 +3235,11 @@
 				</oneof>
 			</forbidden>
 		</quality>
+		<quality>
+			<name>Technomancer</name>
+			<bonus>
+				<addecho amendoperation="addnode">Skinlink</addecho>
+			</bonus>
+		</quality>
 	</qualities>
 </chummer>
-
-
-
-
-
-
-
-
-
