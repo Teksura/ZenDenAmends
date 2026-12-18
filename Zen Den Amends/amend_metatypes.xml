@@ -19,10 +19,1112 @@
 -->
 <chummer>
 	<metatypes>
+		<!-- Region Valkyrie Stuff-->
+		<metatype>
+			<name>Human</name>
+			<metavariants>
+				<metavariant amendoperation="append">
+					<id>673b6eca-7af0-4eec-af1a-c6b7bce501f9</id>
+					<name>Valkyrie</name>
+					<category>Metavariant</category>
+					<karma>15</karma>
+					<bodmin>1</bodmin>
+					<bodmax>6</bodmax>
+					<bodaug>10</bodaug>
+					<agimin>1</agimin>
+					<agimax>6</agimax>
+					<agiaug>10</agiaug>
+					<reamin>1</reamin>
+					<reamax>6</reamax>
+					<reaaug>10</reaaug>
+					<strmin>2</strmin>
+					<strmax>7</strmax>
+					<straug>11</straug>
+					<chamin>1</chamin>
+					<chamax>6</chamax>
+					<chaaug>10</chaaug>
+					<intmin>1</intmin>
+					<intmax>6</intmax>
+					<intaug>10</intaug>
+					<logmin>1</logmin>
+					<logmax>6</logmax>
+					<logaug>10</logaug>
+					<wilmin>1</wilmin>
+					<wilmax>6</wilmax>
+					<wilaug>10</wilaug>
+					<inimin>2</inimin>
+					<inimax>12</inimax>
+					<iniaug>20</iniaug>
+					<edgmin>2</edgmin>
+					<edgmax>6</edgmax>
+					<edgaug>6</edgaug>
+					<magmin>1</magmin>
+					<magmax>6</magmax>
+					<magaug>6</magaug>
+					<resmin>1</resmin>
+					<resmax>6</resmax>
+					<resaug>6</resaug>
+					<essmin>0</essmin>
+					<essmax>6</essmax>
+					<essaug>6</essaug>
+					<depmin>0</depmin>
+					<depmax>0</depmax>
+					<depaug>0</depaug>
+					<qualities>
+						<positive>
+							<quality select="Shapeshifter Form Only">Functional Wings (Type II: Functional Wings)</quality>
+						</positive>
+					</qualities>
+					<bonus />
+					<source>6e</source>
+					<page>1</page>
+				</metavariant>
+			</metavariants>
+		</metatype>
+		<!-- End Region -->
+		<!-- Region Shifter Stuff-->
 		<metatype xpathfilter="contains(category,Shapeshifter)">
 			<logmax amendoperation="replace">6</logmax>
 			<logaug amendoperation="replace">10</logaug>
 		</metatype>
+		<metatype>
+			<name>Shapeshifter: Bovine</name>
+			<metavariants>
+				<metavariant amendoperation="addnode">
+					<id>6c43555f-8c0a-48cb-a045-300d12d62a73</id>
+					<name>Valkyrie</name>
+					<category>Metavariant</category>
+					<karma>115</karma>
+					<bodmin>1</bodmin>
+					<bodmax>6</bodmax>
+					<bodaug>10</bodaug>
+					<agimin>1</agimin>
+					<agimax>6</agimax>
+					<agiaug>10</agiaug>
+					<reamin>1</reamin>
+					<reamax>6</reamax>
+					<reaaug>10</reaaug>
+					<strmin>2</strmin>
+					<strmax>7</strmax>
+					<straug>11</straug>
+					<chamin>1</chamin>
+					<chamax>6</chamax>
+					<chaaug>10</chaaug>
+					<intmin>1</intmin>
+					<intmax>6</intmax>
+					<intaug>10</intaug>
+					<logmin>1</logmin>
+					<logmax>6</logmax>
+					<logaug>10</logaug>
+					<wilmin>1</wilmin>
+					<wilmax>6</wilmax>
+					<wilaug>10</wilaug>
+					<inimin>2</inimin>
+					<inimax>12</inimax>
+					<iniaug>20</iniaug>
+					<edgmin>2</edgmin>
+					<edgmax>6</edgmax>
+					<edgaug>6</edgaug>
+					<magmin>1</magmin>
+					<magmax>6</magmax>
+					<magaug>6</magaug>
+					<resmin>1</resmin>
+					<resmax>6</resmax>
+					<resaug>6</resaug>
+					<essmin>0</essmin>
+					<essmax>6</essmax>
+					<essaug>6</essaug>
+					<depmin>0</depmin>
+					<depmax>0</depmax>
+					<depaug>0</depaug>
+					<initiativedice>1</initiativedice>
+					<walk alt="2/1/0">1/1/0</walk>
+					<run alt="4/1/0">4/1/0</run>
+					<sprint alt="2/1/0">1/1/0</sprint>
+					<powers>
+						<power>Shift (Metahuman Form)</power>
+					</powers>
+					<qualities>
+						<positive>
+							<quality select="Shapeshifter Form Only">Goring Horns</quality>
+							<quality select="Shapeshifter Form Only">Functional Wings (Type II: Functional Wings)</quality>
+						</positive>
+						<negative>
+							<quality removable="True">Uneducated</quality>
+						</negative>
+					</qualities>
+					<bonus>
+						<enableattribute>
+							<name>MAG</name>
+						</enableattribute>
+						<enabletab>
+							<name>critter</name>
+						</enabletab>
+					</bonus>
+					<source>6e</source>
+					<page>1</page>
+				</metavariant>
+			</metavariants>
+		</metatype>
+		<metatype>
+			<name>Shapeshifter: Canine</name>
+			<metavariants>
+				<metavariant amendoperation="addnode">
+					<id>cd6d3a52-a8c3-4638-a24f-1ddde86725bb</id>
+					<name>Valkyrie</name>
+					<category>Metavariant</category>
+					<karma>115</karma>
+					<bodmin>1</bodmin>
+					<bodmax>6</bodmax>
+					<bodaug>10</bodaug>
+					<agimin>1</agimin>
+					<agimax>6</agimax>
+					<agiaug>10</agiaug>
+					<reamin>1</reamin>
+					<reamax>6</reamax>
+					<reaaug>10</reaaug>
+					<strmin>2</strmin>
+					<strmax>7</strmax>
+					<straug>11</straug>
+					<chamin>1</chamin>
+					<chamax>6</chamax>
+					<chaaug>10</chaaug>
+					<intmin>1</intmin>
+					<intmax>6</intmax>
+					<intaug>10</intaug>
+					<logmin>1</logmin>
+					<logmax>6</logmax>
+					<logaug>10</logaug>
+					<wilmin>1</wilmin>
+					<wilmax>6</wilmax>
+					<wilaug>10</wilaug>
+					<inimin>2</inimin>
+					<inimax>12</inimax>
+					<iniaug>20</iniaug>
+					<edgmin>2</edgmin>
+					<edgmax>6</edgmax>
+					<edgaug>6</edgaug>
+					<magmin>1</magmin>
+					<magmax>6</magmax>
+					<magaug>6</magaug>
+					<resmin>1</resmin>
+					<resmax>6</resmax>
+					<resaug>6</resaug>
+					<essmin>0</essmin>
+					<essmax>6</essmax>
+					<essaug>6</essaug>
+					<depmin>0</depmin>
+					<depmax>0</depmax>
+					<depaug>0</depaug>
+					<initiativedice>1</initiativedice>
+					<walk alt="2/1/0">1/1/0</walk>
+					<run alt="4/1/0">4/1/0</run>
+					<sprint alt="2/1/0">1/1/0</sprint>
+					<powers>
+						<power>Shift (Metahuman Form)</power>
+					</powers>
+					<qualities>
+						<positive>
+							<quality>Low-Light Vision</quality>
+							<quality>Broadened Auditory System (Ultrasound)</quality>
+							<quality>Vomeronasal Organ</quality>
+							<quality select="Shapeshifter Form Only">Functional Wings (Type II: Functional Wings)</quality>
+						</positive>
+					</qualities>
+					<bonus>
+						<naturalweapon>
+							<name>Bite (Canine Form)</name>
+							<reach>0</reach>
+							<damage>({STR}+1)P</damage>
+							<ap>-1</ap>
+							<useskill>Unarmed Combat</useskill>
+							<accuracy>Physical</accuracy>
+							<source>RF</source>
+							<page>105</page>
+						</naturalweapon>
+						<enableattribute>
+							<name>MAG</name>
+						</enableattribute>
+						<enabletab>
+							<name>critter</name>
+						</enabletab>
+					</bonus>
+					<source>6e</source>
+					<page>1</page>
+				</metavariant>
+			</metavariants>
+		</metatype>
+		<metatype>
+			<name>Shapeshifter: Equine</name>
+			<metavariants>
+				<metavariant amendoperation="addnode">
+					<id>9b2b5391-16f3-44c1-80a8-d8a8f4dc0824</id>
+					<name>Valkyrie</name>
+					<category>Metavariant</category>
+					<karma>115</karma>
+					<bodmin>1</bodmin>
+					<bodmax>6</bodmax>
+					<bodaug>10</bodaug>
+					<agimin>1</agimin>
+					<agimax>6</agimax>
+					<agiaug>10</agiaug>
+					<reamin>1</reamin>
+					<reamax>6</reamax>
+					<reaaug>10</reaaug>
+					<strmin>2</strmin>
+					<strmax>7</strmax>
+					<straug>11</straug>
+					<chamin>1</chamin>
+					<chamax>6</chamax>
+					<chaaug>10</chaaug>
+					<intmin>1</intmin>
+					<intmax>6</intmax>
+					<intaug>10</intaug>
+					<logmin>1</logmin>
+					<logmax>6</logmax>
+					<logaug>10</logaug>
+					<wilmin>1</wilmin>
+					<wilmax>6</wilmax>
+					<wilaug>10</wilaug>
+					<inimin>2</inimin>
+					<inimax>12</inimax>
+					<iniaug>20</iniaug>
+					<edgmin>2</edgmin>
+					<edgmax>6</edgmax>
+					<edgaug>6</edgaug>
+					<magmin>1</magmin>
+					<magmax>6</magmax>
+					<magaug>6</magaug>
+					<resmin>1</resmin>
+					<resmax>6</resmax>
+					<resaug>6</resaug>
+					<essmin>0</essmin>
+					<essmax>6</essmax>
+					<essaug>6</essaug>
+					<depmin>0</depmin>
+					<depmax>0</depmax>
+					<depaug>0</depaug>
+					<initiativedice>1</initiativedice>
+					<walk alt="2/1/0">1/1/0</walk>
+					<run alt="4/1/0">4/1/0</run>
+					<sprint alt="2/1/0">1/1/0</sprint>
+					<powers>
+						<power>Shift (Metahuman Form)</power>
+					</powers>
+					<qualities>
+						<positive>
+							<quality>Keen-Eared</quality>
+							<quality select="Shapeshifter Form Only">Functional Wings (Type II: Functional Wings)</quality>
+						</positive>
+						<negative>
+							<quality removable="True">Uneducated</quality>
+						</negative>
+					</qualities>
+					<bonus>
+						<enableattribute>
+							<name>MAG</name>
+						</enableattribute>
+						<enabletab>
+							<name>critter</name>
+						</enabletab>
+					</bonus>
+					<source>6e</source>
+					<page>1</page>
+				</metavariant>
+			</metavariants>
+		</metatype>
+		<metatype>
+			<name>Shapeshifter: Falconine</name>
+			<metavariants>
+				<metavariant amendoperation="addnode">
+					<id>f3d8cd6b-b244-4c23-920e-72690e8f4d99</id>
+					<name>Valkyrie</name>
+					<category>Metavariant</category>
+					<karma>115</karma>
+					<bodmin>1</bodmin>
+					<bodmax>6</bodmax>
+					<bodaug>10</bodaug>
+					<agimin>1</agimin>
+					<agimax>6</agimax>
+					<agiaug>10</agiaug>
+					<reamin>1</reamin>
+					<reamax>6</reamax>
+					<reaaug>10</reaaug>
+					<strmin>2</strmin>
+					<strmax>7</strmax>
+					<straug>11</straug>
+					<chamin>1</chamin>
+					<chamax>6</chamax>
+					<chaaug>10</chaaug>
+					<intmin>1</intmin>
+					<intmax>6</intmax>
+					<intaug>10</intaug>
+					<logmin>1</logmin>
+					<logmax>6</logmax>
+					<logaug>10</logaug>
+					<wilmin>1</wilmin>
+					<wilmax>6</wilmax>
+					<wilaug>10</wilaug>
+					<inimin>2</inimin>
+					<inimax>12</inimax>
+					<iniaug>20</iniaug>
+					<edgmin>2</edgmin>
+					<edgmax>6</edgmax>
+					<edgaug>6</edgaug>
+					<magmin>1</magmin>
+					<magmax>6</magmax>
+					<magaug>6</magaug>
+					<resmin>1</resmin>
+					<resmax>6</resmax>
+					<resaug>6</resaug>
+					<essmin>0</essmin>
+					<essmax>6</essmax>
+					<essaug>6</essaug>
+					<depmin>0</depmin>
+					<depmax>0</depmax>
+					<depaug>0</depaug>
+					<initiativedice>1</initiativedice>
+					<walk alt="2/1/0">1/1/0</walk>
+					<run alt="4/1/0">4/1/0</run>
+					<sprint alt="2/1/0">1/1/0</sprint>
+					<powers>
+						<power>Shift (Metahuman Form)</power>
+					</powers>
+					<qualities>
+						<positive>
+							<quality>Hawk Eye</quality>
+							<quality select="Shapeshifter Form Only">Functional Wings (Type II: Functional Wings)</quality>
+						</positive>
+						<negative>
+							<quality removable="True">Uneducated</quality>
+						</negative>
+					</qualities>
+					<bonus>
+						<naturalweapon>
+							<name>Bite (Falconine Form)</name>
+							<reach>-1</reach>
+							<damage>({STR}+2)P</damage>
+							<ap>-1</ap>
+							<useskill>Unarmed Combat</useskill>
+							<accuracy>Physical</accuracy>
+							<source>RF</source>
+							<page>105</page>
+						</naturalweapon>
+						<naturalweapon>
+							<name>Talons (Falconine Form)</name>
+							<reach>0</reach>
+							<damage>({STR})P</damage>
+							<ap>0</ap>
+							<useskill>Unarmed Combat</useskill>
+							<accuracy>Physical</accuracy>
+							<source>RF</source>
+							<page>105</page>
+						</naturalweapon>
+						<enableattribute>
+							<name>MAG</name>
+						</enableattribute>
+						<enabletab>
+							<name>critter</name>
+						</enabletab>
+					</bonus>
+					<source>6e</source>
+					<page>1</page>
+				</metavariant>
+			</metavariants>
+		</metatype>
+		<metatype>
+			<name>Shapeshifter: Leonine</name>
+			<metavariants>
+				<metavariant amendoperation="addnode">
+					<id>ac1aad16-d59f-4c61-bec3-b9788387bc3d</id>
+					<name>Valkyrie</name>
+					<category>Metavariant</category>
+					<karma>115</karma>
+					<bodmin>1</bodmin>
+					<bodmax>6</bodmax>
+					<bodaug>10</bodaug>
+					<agimin>1</agimin>
+					<agimax>6</agimax>
+					<agiaug>10</agiaug>
+					<reamin>1</reamin>
+					<reamax>6</reamax>
+					<reaaug>10</reaaug>
+					<strmin>2</strmin>
+					<strmax>7</strmax>
+					<straug>11</straug>
+					<chamin>1</chamin>
+					<chamax>6</chamax>
+					<chaaug>10</chaaug>
+					<intmin>1</intmin>
+					<intmax>6</intmax>
+					<intaug>10</intaug>
+					<logmin>1</logmin>
+					<logmax>6</logmax>
+					<logaug>10</logaug>
+					<wilmin>1</wilmin>
+					<wilmax>6</wilmax>
+					<wilaug>10</wilaug>
+					<inimin>2</inimin>
+					<inimax>12</inimax>
+					<iniaug>20</iniaug>
+					<edgmin>2</edgmin>
+					<edgmax>6</edgmax>
+					<edgaug>6</edgaug>
+					<magmin>1</magmin>
+					<magmax>6</magmax>
+					<magaug>6</magaug>
+					<resmin>1</resmin>
+					<resmax>6</resmax>
+					<resaug>6</resaug>
+					<essmin>0</essmin>
+					<essmax>6</essmax>
+					<essaug>6</essaug>
+					<depmin>0</depmin>
+					<depmax>0</depmax>
+					<depaug>0</depaug>
+					<initiativedice>1</initiativedice>
+					<walk alt="2/1/0">1/1/0</walk>
+					<run alt="4/1/0">4/1/0</run>
+					<sprint alt="2/1/0">1/1/0</sprint>
+					<powers>
+						<power>Shift (Metahuman Form)</power>
+					</powers>
+					<qualities>
+						<positive>
+							<quality>Balance Receptor</quality>
+							<quality>Low-Light Vision</quality>
+							<quality>Broadened Auditory System (Ultrasound)</quality>
+							<quality select="Shapeshifter Form Only">Functional Wings (Type II: Functional Wings)</quality>
+						</positive>
+						<negative>
+							<quality removable="True">Uneducated</quality>
+						</negative>
+					</qualities>
+					<bonus>
+						<naturalweapon>
+							<name>Bite (Leonine Form)</name>
+							<reach>0</reach>
+							<damage>({STR}+1)P</damage>
+							<ap>-1</ap>
+							<useskill>Unarmed Combat</useskill>
+							<accuracy>Physical</accuracy>
+							<source>RF</source>
+							<page>105</page>
+						</naturalweapon>
+						<naturalweapon>
+							<name>Claws</name>
+							<reach>1</reach>
+							<damage>({STR}+1)P</damage>
+							<ap>-1</ap>
+							<useskill>Unarmed Combat</useskill>
+							<accuracy>Physical</accuracy>
+							<source>RF</source>
+							<page>105</page>
+						</naturalweapon>
+						<enableattribute>
+							<name>MAG</name>
+						</enableattribute>
+						<enabletab>
+							<name>critter</name>
+						</enabletab>
+					</bonus>
+					<source>6e</source>
+					<page>1</page>
+				</metavariant>
+			</metavariants>
+		</metatype>
+		<metatype>
+			<name>Shapeshifter: Lupine</name>
+			<metavariants>
+				<metavariant amendoperation="addnode">
+					<id>af53ef9e-4661-410d-83a7-b0ad4627f37d</id>
+					<name>Valkyrie</name>
+					<category>Metavariant</category>
+					<karma>115</karma>
+					<bodmin>1</bodmin>
+					<bodmax>6</bodmax>
+					<bodaug>10</bodaug>
+					<agimin>1</agimin>
+					<agimax>6</agimax>
+					<agiaug>10</agiaug>
+					<reamin>1</reamin>
+					<reamax>6</reamax>
+					<reaaug>10</reaaug>
+					<strmin>2</strmin>
+					<strmax>7</strmax>
+					<straug>11</straug>
+					<chamin>1</chamin>
+					<chamax>6</chamax>
+					<chaaug>10</chaaug>
+					<intmin>1</intmin>
+					<intmax>6</intmax>
+					<intaug>10</intaug>
+					<logmin>1</logmin>
+					<logmax>6</logmax>
+					<logaug>10</logaug>
+					<wilmin>1</wilmin>
+					<wilmax>6</wilmax>
+					<wilaug>10</wilaug>
+					<inimin>2</inimin>
+					<inimax>12</inimax>
+					<iniaug>20</iniaug>
+					<edgmin>2</edgmin>
+					<edgmax>6</edgmax>
+					<edgaug>6</edgaug>
+					<magmin>1</magmin>
+					<magmax>6</magmax>
+					<magaug>6</magaug>
+					<resmin>1</resmin>
+					<resmax>6</resmax>
+					<resaug>6</resaug>
+					<essmin>0</essmin>
+					<essmax>6</essmax>
+					<essaug>6</essaug>
+					<depmin>0</depmin>
+					<depmax>0</depmax>
+					<depaug>0</depaug>
+					<initiativedice>1</initiativedice>
+					<walk alt="2/1/0">1/1/0</walk>
+					<run alt="4/1/0">4/1/0</run>
+					<sprint alt="2/1/0">1/1/0</sprint>
+					<powers>
+						<power>Shift (Metahuman Form)</power>
+					</powers>
+					<qualities>
+						<positive>
+							<quality>Vomeronasal Organ</quality>
+							<quality>Low-Light Vision</quality>
+							<quality>Broadened Auditory System (Ultrasound)</quality>
+							<quality select="Shapeshifter Form Only">Functional Wings (Type II: Functional Wings)</quality>
+						</positive>
+						<negative>
+							<quality removable="True">Uneducated</quality>
+						</negative>
+					</qualities>
+					<bonus>
+						<naturalweapon>
+							<name>Bite (Lupine Form)</name>
+							<reach>0</reach>
+							<damage>({STR}+1)P</damage>
+							<ap>-1</ap>
+							<useskill>Unarmed Combat</useskill>
+							<accuracy>Physical</accuracy>
+							<source>RF</source>
+							<page>105</page>
+						</naturalweapon>
+						<enableattribute>
+							<name>MAG</name>
+						</enableattribute>
+						<enabletab>
+							<name>critter</name>
+						</enabletab>
+					</bonus>
+					<source>6e</source>
+					<page>1</page>
+				</metavariant>
+			</metavariants>
+		</metatype>
+		<metatype>
+			<name>Shapeshifter: Pantherine</name>
+			<metavariants>
+				<metavariant amendoperation="addnode">
+					<id>4e6cfccb-01e5-49d3-a7b4-1073aed7c28b</id>
+					<name>Valkyrie</name>
+					<category>Metavariant</category>
+					<karma>115</karma>
+					<bodmin>1</bodmin>
+					<bodmax>6</bodmax>
+					<bodaug>10</bodaug>
+					<agimin>1</agimin>
+					<agimax>6</agimax>
+					<agiaug>10</agiaug>
+					<reamin>1</reamin>
+					<reamax>6</reamax>
+					<reaaug>10</reaaug>
+					<strmin>2</strmin>
+					<strmax>7</strmax>
+					<straug>11</straug>
+					<chamin>1</chamin>
+					<chamax>6</chamax>
+					<chaaug>10</chaaug>
+					<intmin>1</intmin>
+					<intmax>6</intmax>
+					<intaug>10</intaug>
+					<logmin>1</logmin>
+					<logmax>6</logmax>
+					<logaug>10</logaug>
+					<wilmin>1</wilmin>
+					<wilmax>6</wilmax>
+					<wilaug>10</wilaug>
+					<inimin>2</inimin>
+					<inimax>12</inimax>
+					<iniaug>20</iniaug>
+					<edgmin>2</edgmin>
+					<edgmax>6</edgmax>
+					<edgaug>6</edgaug>
+					<magmin>1</magmin>
+					<magmax>6</magmax>
+					<magaug>6</magaug>
+					<resmin>1</resmin>
+					<resmax>6</resmax>
+					<resaug>6</resaug>
+					<essmin>0</essmin>
+					<essmax>6</essmax>
+					<essaug>6</essaug>
+					<depmin>0</depmin>
+					<depmax>0</depmax>
+					<depaug>0</depaug>
+					<initiativedice>1</initiativedice>
+					<walk alt="2/1/0">1/1/0</walk>
+					<run alt="4/1/0">4/1/0</run>
+					<sprint alt="2/1/0">1/1/0</sprint>
+					<powers>
+						<power>Shift (Metahuman Form)</power>
+					</powers>
+					<qualities>
+						<positive>
+							<quality>Balance Receptor</quality>
+							<quality>Broadened Auditory System (Ultrasound)</quality>
+							<quality>Low-Light Vision</quality>
+							<quality select="Shapeshifter Form Only">Functional Wings (Type II: Functional Wings)</quality>
+						</positive>
+						<negative>
+							<quality removable="True">Uneducated</quality>
+						</negative>
+					</qualities>
+					<bonus>
+						<naturalweapon>
+							<name>Bite (Pantherine Form)</name>
+							<reach>0</reach>
+							<damage>({STR}+2)P</damage>
+							<ap>-3</ap>
+							<useskill>Unarmed Combat</useskill>
+							<accuracy>Physical</accuracy>
+							<source>RF</source>
+							<page>105</page>
+						</naturalweapon>
+						<naturalweapon>
+							<name>Claws</name>
+							<reach>0</reach>
+							<damage>({STR}+1)P</damage>
+							<ap>0</ap>
+							<useskill>Unarmed Combat</useskill>
+							<accuracy>Physical</accuracy>
+							<source>RF</source>
+							<page>105</page>
+						</naturalweapon>
+						<enableattribute>
+							<name>MAG</name>
+						</enableattribute>
+						<enabletab>
+							<name>critter</name>
+						</enabletab>
+					</bonus>
+					<source>6e</source>
+					<page>1</page>
+				</metavariant>
+			</metavariants>
+		</metatype>
+		<metatype>
+			<name>Shapeshifter: Tigrine</name>
+			<metavariants>
+				<metavariant amendoperation="addnode">
+					<id>0de700b4-babf-42b8-a19e-dbc11266a5ce</id>
+					<name>Valkyrie</name>
+					<category>Metavariant</category>
+					<karma>115</karma>
+					<bodmin>1</bodmin>
+					<bodmax>6</bodmax>
+					<bodaug>10</bodaug>
+					<agimin>1</agimin>
+					<agimax>6</agimax>
+					<agiaug>10</agiaug>
+					<reamin>1</reamin>
+					<reamax>6</reamax>
+					<reaaug>10</reaaug>
+					<strmin>2</strmin>
+					<strmax>7</strmax>
+					<straug>11</straug>
+					<chamin>1</chamin>
+					<chamax>6</chamax>
+					<chaaug>10</chaaug>
+					<intmin>1</intmin>
+					<intmax>6</intmax>
+					<intaug>10</intaug>
+					<logmin>1</logmin>
+					<logmax>6</logmax>
+					<logaug>10</logaug>
+					<wilmin>1</wilmin>
+					<wilmax>6</wilmax>
+					<wilaug>10</wilaug>
+					<inimin>2</inimin>
+					<inimax>12</inimax>
+					<iniaug>20</iniaug>
+					<edgmin>2</edgmin>
+					<edgmax>6</edgmax>
+					<edgaug>6</edgaug>
+					<magmin>1</magmin>
+					<magmax>6</magmax>
+					<magaug>6</magaug>
+					<resmin>1</resmin>
+					<resmax>6</resmax>
+					<resaug>6</resaug>
+					<essmin>0</essmin>
+					<essmax>6</essmax>
+					<essaug>6</essaug>
+					<depmin>0</depmin>
+					<depmax>0</depmax>
+					<depaug>0</depaug>
+					<initiativedice>1</initiativedice>
+					<walk alt="2/1/0">1/1/0</walk>
+					<run alt="4/1/0">4/1/0</run>
+					<sprint alt="2/1/0">1/1/0</sprint>
+					<powers>
+						<power>Shift (Metahuman Form)</power>
+					</powers>
+					<qualities>
+						<positive>
+							<quality>Balance Receptor</quality>
+							<quality>Broadened Auditory System (Ultrasound)</quality>
+							<quality>Low-Light Vision</quality>
+							<quality select="Shapeshifter Form Only">Functional Wings (Type II: Functional Wings)</quality>
+						</positive>
+						<negative>
+							<quality removable="True">Uneducated</quality>
+						</negative>
+					</qualities>
+					<bonus>
+						<naturalweapon>
+							<name>Bite (Tigrine Form)</name>
+							<reach>0</reach>
+							<damage>({STR}+2)P</damage>
+							<ap>-2</ap>
+							<useskill>Unarmed Combat</useskill>
+							<accuracy>Physical</accuracy>
+							<source>RF</source>
+							<page>105</page>
+						</naturalweapon>
+						<naturalweapon>
+							<name>Claws</name>
+							<reach>1</reach>
+							<damage>({STR}+1)P</damage>
+							<ap>-1</ap>
+							<useskill>Unarmed Combat</useskill>
+							<accuracy>Physical</accuracy>
+							<source>RF</source>
+							<page>105</page>
+						</naturalweapon>
+						<enableattribute>
+							<name>MAG</name>
+						</enableattribute>
+						<enabletab>
+							<name>critter</name>
+						</enabletab>
+					</bonus>
+					<source>6e</source>
+					<page>1</page>
+				</metavariant>
+			</metavariants>
+		</metatype>
+		<metatype>
+			<name>Shapeshifter: Ursine</name>
+			<metavariants>
+				<metavariant amendoperation="addnode">
+					<id>0b3de127-c8d0-4296-9b27-5b724d303f7a</id>
+					<name>Valkyrie</name>
+					<category>Metavariant</category>
+					<karma>115</karma>
+					<bodmin>1</bodmin>
+					<bodmax>6</bodmax>
+					<bodaug>10</bodaug>
+					<agimin>1</agimin>
+					<agimax>6</agimax>
+					<agiaug>10</agiaug>
+					<reamin>1</reamin>
+					<reamax>6</reamax>
+					<reaaug>10</reaaug>
+					<strmin>2</strmin>
+					<strmax>7</strmax>
+					<straug>11</straug>
+					<chamin>1</chamin>
+					<chamax>6</chamax>
+					<chaaug>10</chaaug>
+					<intmin>1</intmin>
+					<intmax>6</intmax>
+					<intaug>10</intaug>
+					<logmin>1</logmin>
+					<logmax>6</logmax>
+					<logaug>10</logaug>
+					<wilmin>1</wilmin>
+					<wilmax>6</wilmax>
+					<wilaug>10</wilaug>
+					<inimin>2</inimin>
+					<inimax>12</inimax>
+					<iniaug>20</iniaug>
+					<edgmin>2</edgmin>
+					<edgmax>6</edgmax>
+					<edgaug>6</edgaug>
+					<magmin>1</magmin>
+					<magmax>6</magmax>
+					<magaug>6</magaug>
+					<resmin>1</resmin>
+					<resmax>6</resmax>
+					<resaug>6</resaug>
+					<essmin>0</essmin>
+					<essmax>6</essmax>
+					<essaug>6</essaug>
+					<depmin>0</depmin>
+					<depmax>0</depmax>
+					<depaug>0</depaug>
+					<initiativedice>1</initiativedice>
+					<walk alt="2/1/0">1/1/0</walk>
+					<run alt="4/1/0">4/1/0</run>
+					<sprint alt="2/1/0">1/1/0</sprint>
+					<powers>
+						<power>Shift (Metahuman Form)</power>
+					</powers>
+					<qualities>
+						<positive>
+							<quality>Broadened Auditory System (Ultrasound)</quality>
+							<quality>Keen-Eared</quality>
+							<quality>Low-Light Vision</quality>
+							<quality>Vomeronasal Organ</quality>
+							<quality select="Shapeshifter Form Only">Functional Wings (Type II: Functional Wings)</quality>
+						</positive>
+						<negative>
+							<quality removable="True">Uneducated</quality>
+						</negative>
+					</qualities>
+					<bonus>
+						<naturalweapon>
+							<name>Bite (Ursine Form)</name>
+							<reach>0</reach>
+							<damage>({STR}+2)P</damage>
+							<ap>-2</ap>
+							<useskill>Unarmed Combat</useskill>
+							<accuracy>Physical</accuracy>
+							<source>RF</source>
+							<page>105</page>
+						</naturalweapon>
+						<naturalweapon>
+							<name>Claws</name>
+							<reach>1</reach>
+							<damage>({STR}+3)P</damage>
+							<ap>-1</ap>
+							<useskill>Unarmed Combat</useskill>
+							<accuracy>Physical</accuracy>
+							<source>RF</source>
+							<page>105</page>
+						</naturalweapon>
+						<enableattribute>
+							<name>MAG</name>
+						</enableattribute>
+						<enabletab>
+							<name>critter</name>
+						</enabletab>
+					</bonus>
+					<source>6e</source>
+					<page>1</page>
+				</metavariant>
+			</metavariants>
+		</metatype>
+		<metatype>
+			<name>Shapeshifter: Vulpine</name>
+			<metavariants>
+				<metavariant amendoperation="addnode">
+					<id>dd22da4d-3e61-424d-8db8-c93803535b78</id>
+					<name>Valkyrie</name>
+					<category>Metavariant</category>
+					<karma>115</karma>
+					<bodmin>1</bodmin>
+					<bodmax>6</bodmax>
+					<bodaug>10</bodaug>
+					<agimin>1</agimin>
+					<agimax>6</agimax>
+					<agiaug>10</agiaug>
+					<reamin>1</reamin>
+					<reamax>6</reamax>
+					<reaaug>10</reaaug>
+					<strmin>2</strmin>
+					<strmax>7</strmax>
+					<straug>11</straug>
+					<chamin>1</chamin>
+					<chamax>6</chamax>
+					<chaaug>10</chaaug>
+					<intmin>1</intmin>
+					<intmax>6</intmax>
+					<intaug>10</intaug>
+					<logmin>1</logmin>
+					<logmax>6</logmax>
+					<logaug>10</logaug>
+					<wilmin>1</wilmin>
+					<wilmax>6</wilmax>
+					<wilaug>10</wilaug>
+					<inimin>2</inimin>
+					<inimax>12</inimax>
+					<iniaug>20</iniaug>
+					<edgmin>2</edgmin>
+					<edgmax>6</edgmax>
+					<edgaug>6</edgaug>
+					<magmin>1</magmin>
+					<magmax>6</magmax>
+					<magaug>6</magaug>
+					<resmin>1</resmin>
+					<resmax>6</resmax>
+					<resaug>6</resaug>
+					<essmin>0</essmin>
+					<essmax>6</essmax>
+					<essaug>6</essaug>
+					<depmin>0</depmin>
+					<depmax>0</depmax>
+					<depaug>0</depaug>
+					<initiativedice>1</initiativedice>
+					<walk alt="2/1/0">1/1/0</walk>
+					<run alt="4/1/0">4/1/0</run>
+					<sprint alt="2/1/0">1/1/0</sprint>
+					<powers>
+						<power>Shift (Metahuman Form)</power>
+					</powers>
+					<qualities>
+						<positive>
+							<quality>Broadened Auditory System (Ultrasound)</quality>
+							<quality>Keen-Eared</quality>
+							<quality>Low-Light Vision</quality>
+							<quality>Vomeronasal Organ</quality>
+							<quality select="Shapeshifter Form Only">Functional Wings (Type II: Functional Wings)</quality>
+						</positive>
+						<negative>
+							<quality removable="True">Uneducated</quality>
+						</negative>
+					</qualities>
+					<bonus>
+						<naturalweapon>
+							<name>Bite (Vulpine Form)</name>
+							<reach>0</reach>
+							<damage>({STR}+1)P</damage>
+							<ap>-</ap>
+							<useskill>Unarmed Combat</useskill>
+							<accuracy>Physical</accuracy>
+							<source>RF</source>
+							<page>105</page>
+						</naturalweapon>
+						<enableattribute>
+							<name>MAG</name>
+						</enableattribute>
+						<enabletab>
+							<name>critter</name>
+						</enabletab>
+					</bonus>
+					<source>6e</source>
+					<page>1</page>
+				</metavariant>
+			</metavariants>
+		</metatype>
+		<metatype>
+			<name>Shapeshifter: Phocine</name>
+			<metavariants>
+				<metavariant amendoperation="addnode">
+					<id>e7ff6c44-2338-4168-a745-4c3e0e56c61c</id>
+					<name>Valkyrie</name>
+					<category>Metavariant</category>
+					<karma>115</karma>
+					<bodmin>1</bodmin>
+					<bodmax>6</bodmax>
+					<bodaug>10</bodaug>
+					<agimin>1</agimin>
+					<agimax>6</agimax>
+					<agiaug>10</agiaug>
+					<reamin>1</reamin>
+					<reamax>6</reamax>
+					<reaaug>10</reaaug>
+					<strmin>2</strmin>
+					<strmax>7</strmax>
+					<straug>11</straug>
+					<chamin>1</chamin>
+					<chamax>6</chamax>
+					<chaaug>10</chaaug>
+					<intmin>1</intmin>
+					<intmax>6</intmax>
+					<intaug>10</intaug>
+					<logmin>1</logmin>
+					<logmax>6</logmax>
+					<logaug>10</logaug>
+					<wilmin>1</wilmin>
+					<wilmax>6</wilmax>
+					<wilaug>10</wilaug>
+					<inimin>2</inimin>
+					<inimax>12</inimax>
+					<iniaug>20</iniaug>
+					<edgmin>2</edgmin>
+					<edgmax>6</edgmax>
+					<edgaug>6</edgaug>
+					<magmin>1</magmin>
+					<magmax>6</magmax>
+					<magaug>6</magaug>
+					<resmin>1</resmin>
+					<resmax>6</resmax>
+					<resaug>6</resaug>
+					<essmin>0</essmin>
+					<essmax>6</essmax>
+					<essaug>6</essaug>
+					<depmin>0</depmin>
+					<depmax>0</depmax>
+					<depaug>0</depaug>
+					<initiativedice>1</initiativedice>
+					<walk alt="2/1/0">1/1/0</walk>
+					<run alt="4/1/0">4/1/0</run>
+					<sprint alt="2/1/0">1/1/0</sprint>
+					<powers>
+						<power>Shift (Metahuman Form)</power>
+					</powers>
+					<qualities>
+						<positive>
+							<!-- It is mentioned explicitly that the webbed digits and the senses of smell/hearing carry over to metahuman form-->
+							<quality>Keen-Eared</quality>
+							<quality>Vomeronasal Organ</quality>
+							<quality>Low-Light Vision</quality>
+							<quality>Webbed Digits</quality>
+							<quality select="Shapeshifter Form Only">Animal Pelage (Insulating Pelt)</quality>
+							<quality select="Shapeshifter Form Only">Underwater Vision</quality>
+							<quality select="Shapeshifter Form Only">Functional Wings (Type II: Functional Wings)</quality>
+						</positive>
+						<negative>
+							<quality removable="True">Uneducated</quality>
+						</negative>
+					</qualities>
+					<bonus>
+						<enableattribute>
+							<name>MAG</name>
+						</enableattribute>
+						<enabletab>
+							<name>critter</name>
+						</enabletab>
+					</bonus>
+					<source>6e</source>
+					<page>1</page>
+				</metavariant>
+			</metavariants>
+		</metatype>
+		<!-- Shifter Errata -->
+		<metatype xpathfilter="contains(name,'Shapeshifter')">
+			<metavariants>
+				<metavariant>
+					<powers amendoperation="addnode">
+						<power select="Silver, Severe">Allergy</power>
+					</powers>
+					<powers amendoperation="addnode">
+						<power removable="False">Dual Natured</power>
+					</powers>
+					<powers amendoperation="addnode">
+						<power removable="False">Minor Regeneration</power>
+					</powers>
+					<powers amendoperation="addnode">
+						<power select="Silver">Vulnerability</power>
+					</powers>
+				</metavariant>
+			</metavariants>
+		</metatype>
+		<!-- End Region -->
 		<!-- Region Metasapient -->
 		<metatype>
 			<name>Pixie</name>
@@ -76,85 +1178,5 @@
 			</qualities>
 		</metatype>
 		<!-- End Region -->
-		<!-- Shifter Errata -->
-		<metatype xpathfilter="contains(name,'Shapeshifter')">
-			<metavariants>
-				<metavariant>
-					<powers amendoperation="addnode">
-						<power select="Silver, Severe">Allergy</power>
-					</powers>
-					<powers amendoperation="addnode">
-						<power removable="False">Dual Natured</power>
-					</powers>
-					<powers amendoperation="addnode">
-						<power removable="False">Minor Regeneration</power>
-					</powers>
-					<powers amendoperation="addnode">
-						<power select="Silver">Vulnerability</power>
-					</powers>
-				</metavariant>
-			</metavariants>
-		</metatype>
-		<metatype>
-			<name>Human</name>
-			<metavariants>
-				<metavariant amendoperation="append">
-					<id>673b6eca-7af0-4eec-af1a-c6b7bce501f9</id>
-					<name>Valkyrie</name>
-					<category>Metavariant</category>
-					<karma>15</karma>
-					<bodmin>1</bodmin>
-					<bodmax>6</bodmax>
-					<bodaug>10</bodaug>
-					<agimin>1</agimin>
-					<agimax>6</agimax>
-					<agiaug>10</agiaug>
-					<reamin>1</reamin>
-					<reamax>6</reamax>
-					<reaaug>10</reaaug>
-					<strmin>2</strmin>
-					<strmax>7</strmax>
-					<straug>11</straug>
-					<chamin>1</chamin>
-					<chamax>6</chamax>
-					<chaaug>10</chaaug>
-					<intmin>1</intmin>
-					<intmax>6</intmax>
-					<intaug>10</intaug>
-					<logmin>1</logmin>
-					<logmax>6</logmax>
-					<logaug>10</logaug>
-					<wilmin>1</wilmin>
-					<wilmax>6</wilmax>
-					<wilaug>10</wilaug>
-					<inimin>2</inimin>
-					<inimax>12</inimax>
-					<iniaug>20</iniaug>
-					<edgmin>2</edgmin>
-					<edgmax>6</edgmax>
-					<edgaug>6</edgaug>
-					<magmin>1</magmin>
-					<magmax>6</magmax>
-					<magaug>6</magaug>
-					<resmin>1</resmin>
-					<resmax>6</resmax>
-					<resaug>6</resaug>
-					<essmin>0</essmin>
-					<essmax>6</essmax>
-					<essaug>6</essaug>
-					<depmin>0</depmin>
-					<depmax>0</depmax>
-					<depaug>0</depaug>
-					<qualities>
-						<positive>
-							<quality>Functional Wings (Type II: Functional Wings)</quality>
-						</positive>
-					</qualities>
-					<bonus />
-					<source>6e</source>
-					<page>1</page>
-				</metavariant>
-			</metavariants>
-		</metatype>
 	</metatypes>
 </chummer>
